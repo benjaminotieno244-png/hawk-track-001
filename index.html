@@ -6,25 +6,23 @@
     <title>HAWK-TRACK--001</title>
 </head>
 <body>
-    <h1>form</h1>
-    <form id = "stock-form">
-        <label for = "item-name">Name</label>
-        <input type="text" id="item-name" 
-    </form>
-    <style> 
-        circle {
-            stroke : oklch(0.7 0.2 351.48);
-            stroke-width: 16px;
-            stroke-dasharray: 0 , 15;
-            stroke-linecap: round;
-        }
-    </style>
-    <svg viewBox="0 0 200 200">
-        <circle cx="100" cy="100" r="50"/>
-    </svg>
-    </form>
-       
+        <form
+            action="http://httpbin.org/post" method="post">
+            <div>
+                <label for="first name">First Name:</label>
+                <input type="text"name="first name" id="first name" required>
+            </div>
+            <div>
+                <label for="last name">Last Name:</label>
+                <input type="text" name="last name" id="last name" required>
+            </div>
+            <div>
+                <label for="age">Age:</label>
+                <input type="number" name="age" id="age" required>
+            </div>
+            <button type="submit">submit</button>
+        </form>  
 <h2>TABLE</h2>
     
 </body>
-</html>
+</html:
